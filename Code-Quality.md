@@ -1,5 +1,3 @@
-# Code Quality
-
 ## Contents 
 * [Code Review Process](#process)
 * [Code Review Checklist](#checklist)
