@@ -1,8 +1,9 @@
 # Contents 
 * [Code Review Process](#process)
 * [Code Review Checklist](#checklist)
-* [Github Conventions](#github)
+* [Database Coding Standards](#database)
 * [Angular Coding Standards](#angular)
+* [Github Conventions](#github)
 
 ## Code Review
 
@@ -98,6 +99,8 @@ For example, don't mix bug fixes with features. Try to keep the scope of the com
 
 ### Effective Commit Messages
 
+Aim for one line commit messages that are descriptive.
+
 Good commit messages are an effective way to communicate context about a change to other members of the development team.
 
 Let's adopt the following conventions:
@@ -115,9 +118,9 @@ Full background post to these guidelines here: [Git Commits](http://chris.beams.
 
 ### Branch Naming Conventions
 
-Features: feature/mapbs-{story id}/short-description
+Features: feature/{story id}/short-description
 
-E.g. feature/mapbs-004/list-all-courses
+E.g. feature/004/list-all-courses
 
 Bugs: bug/short-description
 
