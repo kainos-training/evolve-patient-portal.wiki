@@ -46,7 +46,7 @@ This checklist is for the benefit of the primary reviewer - aka YOU - the person
 
 ## Coding Standards
 
-### Tabs are 4 spaces
+### Tabs are 2 spaces
 
 ### Database
 
