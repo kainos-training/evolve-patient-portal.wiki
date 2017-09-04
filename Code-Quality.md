@@ -46,18 +46,21 @@ This checklist is for the benefit of the primary reviewer - aka YOU - the person
 
 ## Coding Standards
 
+### Tabs are 4 spaces
+
 ### Database
 
 For database we will be guided by the following conventions:
 
 * Object names are easily understood
-* Table names are not pluralized ("User" table not "Users")
-* Abbreviations are few, but allowed (i.e. Qty, Amt, etc.)
-* PascalCase used exclusively with the exception of certain column names (i.e. rowguid)
+* Table names are not pluralised ("User" table not "Users")
+* PascalCase used for enities
+* camelCase used for everything else
 * No underscores
-* Certain keywords are allowed (i.e. Name)
+* Keywords are not allowed to be used as column names
 * Stored procedures are prefaced with "usp"
 * Functions are prefaced with "ufn"
+* Always preface ID's with table name ("UserID") ID is always uppercase
 
 ### Angular
 
@@ -82,6 +85,8 @@ master - This branch will contain code that will be deployed to the Production e
 develop - This branch will be the local development branch which will be periodically updated through pull requests in a peer-reviewed manner. 
 
 Each feature should be maintained in its own branch and the develop branch should be merged into this periodically.
+
+Feature = User story
 
 ### Use Atomic Commits
 
